@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I'm Sorry ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="homeView" class="view active">
+      <div class="home-photo-wall" aria-hidden="true">
+        <img src="assets/solo-1.png.jpeg" alt="" />
+        <img src="assets/solo-2.png.jpeg" alt="" />
+        <img src="assets/solo-3.png.jpeg" alt="" />
+        <img src="assets/solo-4.png.jpeg" alt="" />
+        <img src="assets/solo-5.png.jpeg" alt="" />
+        <img src="assets/solo-6.png.jpeg" alt="" />
+        <img src="assets/solo-7.png.jpeg" alt="" />
+        <img src="assets/solo-8.png.jpeg" alt="" />
+      </div>
+      <div class="card">
+        <h1>I am really sorry 🌻</h1>
+        <p>
+          You mean everything to me. Please forgive me.
+        </p>
+        <div class="button-group">
+          <button id="acceptBtn" class="btn btn-accept">Accept the sorry 💖</button>
+          <button id="rejectBtn" class="btn btn-reject">No, I don't accept 😢</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="happyView" class="view">
+      <div class="home-photo-wall result-photo-wall" aria-hidden="true">
+        <img src="assets/solo-1.png.jpeg" alt="" />
+        <img src="assets/solo-2.png.jpeg" alt="" />
+        <img src="assets/solo-3.png.jpeg" alt="" />
+        <img src="assets/solo-4.png.jpeg" alt="" />
+        <img src="assets/solo-5.png.jpeg" alt="" />
+        <img src="assets/solo-6.png.jpeg" alt="" />
+        <img src="assets/solo-7.png.jpeg" alt="" />
+        <img src="assets/solo-8.png.jpeg" alt="" />
+      </div>
+      <div class="overlay hearts"></div>
+      <div class="card media-card">
+        <div id="thankYouPopup" class="thanks-popup hidden" role="status" aria-live="polite">
+          Thank you for forgiving me, my love ❤️
+        </div>
+        <h2>I love you ❤️</h2>
+        <div class="couple-collage">
+          <img src="assets/couple-1.png.jpeg" alt="Couple photo 1" />
+          <img src="assets/couple-2.png.jpeg" alt="Couple photo 2" />
+          <img src="assets/couple-3.png.jpeg" alt="Couple photo 3" />
+        </div>
+        <p>You said yes... thank you for giving us another chance.</p>
+        <button class="btn btn-back" data-back>Back to Home</button>
+      </div>
+    </section>
+
+    <section id="sadView" class="view">
+      <div class="home-photo-wall result-photo-wall" aria-hidden="true">
+        <img src="assets/solo-1.png.jpeg" alt="" />
+        <img src="assets/solo-2.png.jpeg" alt="" />
+        <img src="assets/solo-3.png.jpeg" alt="" />
+        <img src="assets/solo-4.png.jpeg" alt="" />
+        <img src="assets/solo-5.png.jpeg" alt="" />
+        <img src="assets/solo-6.png.jpeg" alt="" />
+        <img src="assets/solo-7.png.jpeg" alt="" />
+        <img src="assets/solo-8.png.jpeg" alt="" />
+      </div>
+      <div class="overlay tears"></div>
+      <div class="card media-card">
+        <h2>I understand... I am still sorry 💔</h2>
+        <video id="sadVideo" controls loop playsinline>
+          <source src="assets/sad-video.mp4.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <p>Your Shinchan crying video is now set on this page.</p>
+        <button class="btn btn-back" data-back>Back to Home</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="happyAudio" src="assets/love-song.ogg.ogg" loop></audio>
+  <audio id="sadAudio" src="assets/sad-song.ogg.ogg" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
